@@ -15,3 +15,5 @@ Recommended microSD Cards (dirtwave) guide: https://dirtywave.com/pages/recommen
 Official ArkOS github project: https://github.com/christianhaitian/arkos
 
 RG351MP FAQ: https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG351MP
+
+Community Maitained ArkOS: https://github.com/AeolusUX/ArkOS-R3XS
