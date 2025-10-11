@@ -4,6 +4,6 @@ Since I own a Boyhom R36H and have gone through the process of updating, configu
 ## (DRAFT)
 ### Useful links
 ***
-Install ArkOS YT video guide: https://www.youtube.com/watch?v=5y-zTkEGJkI
+Install ArkOS YT video guide: https://www.youtube.com/watch?v=5y-zTkEGJkI \\
 Written guide: https://www.teamxnl.com/installing-or-updating-arkos-r36s-r36h/
 
