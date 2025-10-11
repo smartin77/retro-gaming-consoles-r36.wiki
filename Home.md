@@ -22,6 +22,8 @@ Dirtywave M8 headless tracker project on Github: https://github.com/Dirtywave/M8
 
 ZX Spectrum SoundTracker 1.1 running on R36H (YT): https://www.youtube.com/watch?v=729jATLRYW4
 
+Amiga ProTracker 2.3f running on R36H (YT): https://www.youtube.com/watch?v=Z08yWQFMKy4
+
 Libreto Retroarch guide: https://docs.libretro.com/
 
 Libreto Retroarch ZX Spectrum guide: https://docs.libretro.com/library/fuse/
