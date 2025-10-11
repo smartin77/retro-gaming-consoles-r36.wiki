@@ -1,2 +1,2 @@
-This one will be guide to R36H/S handheld retro consoles.
-As I onwn one of those (Boyhom R36H) and needed to update, configure and so on, I would like also to share my findings and knowledge gathered when I did it.
+This project is a guide to the R36H and R36S handheld retro consoles.
+Since I own a Boyhom R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and the knowledge I gathered along the way.
