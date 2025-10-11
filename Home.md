@@ -17,3 +17,5 @@ Official ArkOS github project: https://github.com/christianhaitian/arkos
 RG351MP FAQ: https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG351MP
 
 Community Maitained ArkOS: https://github.com/AeolusUX/ArkOS-R3XS
+
+Dirtywave M8 headless tracker project on Github: https://github.com/Dirtywave/M8Firmware
