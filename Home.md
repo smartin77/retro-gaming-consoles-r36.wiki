@@ -30,3 +30,20 @@ Libreto Retroarch Amiga guide: https://docs.libretro.com/library/puae/
 
 ### Amiga ProTracker 2.3f
 Download Amiga ProTracker 2.3f: https://github.com/8bitbubsy/pt23f
+
+#### Amiga ProTracker UAE configuration file
+<code>
+# --- PUAE config for ArkOS ---
+kickstart=auto
+
+# Boot ProTracker floppy
+floppy0=/roms/amiga/Pt23f.adf
+
+# Mount a writable hard drive for your MODs
+# modules have to be copied in /roms/amiga/modules/ folder
+filesystem2=rw,DH0:Work:/roms/amiga/,0
+filesystem2=rw,DH1:Mods:/roms/amiga/modules/,0
+
+# Prevent auto-boot from HDDs
+boot1=floppy
+</code>
