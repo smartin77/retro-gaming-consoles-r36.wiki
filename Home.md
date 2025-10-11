@@ -9,3 +9,5 @@ Install ArkOS YT video guide: https://www.youtube.com/watch?v=5y-zTkEGJkI
 Written guide: https://www.teamxnl.com/installing-or-updating-arkos-r36s-r36h/
 
 How to add Amiga game YT guide: https://www.youtube.com/watch?v=t5Nd4uEVsHY
+
+Recommended microSD Cards (dirtwave) guide: https://dirtywave.com/pages/recommended-microsd-cards
