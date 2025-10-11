@@ -32,7 +32,7 @@ Libreto Retroarch Amiga guide: https://docs.libretro.com/library/puae/
 Download Amiga ProTracker 2.3f: https://github.com/8bitbubsy/pt23f
 
 #### Amiga ProTracker UAE configuration file
-```ini Pt23f.uae
+```ini [Pt23f.uae]
 # --- PUAE config for ArkOS ---
 kickstart=auto
 
