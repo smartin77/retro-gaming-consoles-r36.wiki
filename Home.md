@@ -19,3 +19,12 @@ RG351MP FAQ: https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Que
 Community Maitained ArkOS: https://github.com/AeolusUX/ArkOS-R3XS
 
 Dirtywave M8 headless tracker project on Github: https://github.com/Dirtywave/M8Firmware
+
+ZX Spectrum SoundTracker 1.1 running on R36H (YT): https://www.youtube.com/watch?v=729jATLRYW4
+
+Libreto Retroarch guide: https://docs.libretro.com/
+
+Libreto Retroarch ZX Spectrum guide: https://docs.libretro.com/library/fuse/
+
+Libreto Retroarch Amiga guide: https://docs.libretro.com/library/puae/
+
