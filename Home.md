@@ -1,54 +1,56 @@
-This project is a guide to the R36H and R36S handheld retro consoles.
-Since I own a Boyhom R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and the knowledge I gathered along the way.
+# R36H / R36S Handheld Retro Console Guide
+
+This project is a guide for the Boyhom R36H and R36S handheld retro consoles.  
+Since I own an R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and knowledge gathered along the way.
 
 ## (DRAFT...)
-### Useful links
 
-Install ArkOS YT video guide: https://www.youtube.com/watch?v=5y-zTkEGJkI
+### Useful Links
 
-Written guide: https://www.teamxnl.com/installing-or-updating-arkos-r36s-r36h/
+- 📺 [Install ArkOS YouTube Guide](https://www.youtube.com/watch?v=5y-zTkEGJkI)  
+- 📘 [Written ArkOS Install/Update Guide](https://www.teamxnl.com/installing-or-updating-arkos-r36s-r36h/)  
+- 🎮 [How to Add Amiga Games (YouTube)](https://www.youtube.com/watch?v=t5Nd4uEVsHY)  
+- 💾 [Recommended microSD Cards (Dirtywave)](https://dirtywave.com/pages/recommended-microsd-cards)  
+- 🧠 [Official ArkOS GitHub](https://github.com/christianhaitian/arkos)  
+- 📖 [RG351MP FAQ (applies to ArkOS in general)](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG351MP)  
+- 🌱 [Community-maintained ArkOS (AeolusUX)](https://github.com/AeolusUX/ArkOS-R3XS)  
+- 🎵 [Dirtywave M8 Headless Tracker Project](https://github.com/Dirtywave/M8Firmware)  
+- 💻 [Libretro RetroArch Docs](https://docs.libretro.com/)  
+- 🕹️ [Libretro ZX Spectrum (Fuse) Docs](https://docs.libretro.com/library/fuse/)  
+- 💿 [Libretro Amiga (PUAE) Docs](https://docs.libretro.com/library/puae/)  
+- 🧩 [ZX Spectrum SoundTracker 1.1 on R36H (YouTube)](https://www.youtube.com/watch?v=729jATLRYW4)  
+- 🎶 [Amiga ProTracker 2.3f on R36H (YouTube)](https://www.youtube.com/watch?v=Z08yWQFMKy4)
 
-How to add Amiga game YT guide: https://www.youtube.com/watch?v=t5Nd4uEVsHY
+---
 
-Recommended microSD Cards (dirtwave) guide: https://dirtywave.com/pages/recommended-microsd-cards
+## SSH Connection to the Console
 
-Official ArkOS github project: https://github.com/christianhaitian/arkos
+Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. I’m using an MSI-branded one.  
 
-RG351MP FAQ: https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG351MP
+In the **Options** menu of the console UI, open the **Wi-Fi** section.  
+1. Choose **Connect to New Wi-Fi Network** and enter your network password.  
+2. Once connected, your network details will appear under **Current Network Info**.  
+3. To enable remote access (SSH/SFTP/SMB), go to the main **Options** menu and select **Enable Network Services**.  
 
-Community Maitained ArkOS: https://github.com/AeolusUX/ArkOS-R3XS
+You’ll see your console’s IP address there, e.g.:
 
-Dirtywave M8 headless tracker project on Github: https://github.com/Dirtywave/M8Firmware
-
-ZX Spectrum SoundTracker 1.1 running on R36H (YT): https://www.youtube.com/watch?v=729jATLRYW4
-
-Amiga ProTracker 2.3f running on R36H (YT): https://www.youtube.com/watch?v=Z08yWQFMKy4
-
-Libreto Retroarch guide: https://docs.libretro.com/
-
-Libreto Retroarch ZX Spectrum guide: https://docs.libretro.com/library/fuse/
-
-Libreto Retroarch Amiga guide: https://docs.libretro.com/library/puae/
-
-### SSH connection into console
-You can have wifi connection when you use supported WIFI USB dongle. I ame using MSI one.
-In "Options" menu in console UI you have "WIFI" section. In this section you can connect to any of wifi networks available.
-First you have to "Connect to new WIFI connection", where you can connect yo wifi network you want. Of course you also need to put password to this network.  
-After successful connection you have your network info in "Current Network Info" within network manager.  
-For succesful remote connection you need to enable "Enable Remote Services" in main "Options". You will have connection "Address" in "Network Info".
-
-For example:
-```
+```bash
 ssh ark@192.168.0.104
 ```
-When you successfully connect console to the internet also system time of console will be updates according to selected Time Zone (START button > Advanced Settings > Time Zone)
+Default credentials:  
+Username: ark  
+Password: ark
+
+When connected to the Internet, the system clock will automatically sync to your configured Time Zone (accessible via START → Advanced Settings → Time Zone).
 
 ### ArkOS OTA update
-Because updates of the original ArcOS aren't that frequent, you can use OTA (over-the-air) update.  
-You need stable wifi connection. Then you can use "UPDATE" section in main "OPTIONS".
+Official ArkOS releases are not frequent, but you can use OTA (over-the-air) updates directly.  
+You’ll need a stable Wi-Fi connection, then ese the UPDATE section in the main OPTIONS menu
 
 ## ArkOS is Ubuntu
-ArkOS is based on Ubuntu 19.10, so you can use normal shell commands and also `apt install` command.
+ArkOS is based on Ubuntu 19.10, so you can use standard shell commands, including: `apt install`.
+
+_**Use caution** — installing large packages can quickly fill your root partition._
 
 ## Amiga emulation
 
