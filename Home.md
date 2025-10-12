@@ -110,6 +110,38 @@ boot1=floppy
 
 You can place .mod files in /roms/amiga/modules/ and load them inside ProTracker from the Disk Options → MODS: path.
 
-### Amiga multidisk games
+### Amiga multi-disk games (ADF method)
+Some Amiga games come on multiple floppy disks (for example, Lemmings or Desert Strike).  
+You can run these directly in ArkOS using a custom .uae configuration file.
+
+Example 2-disk setup (Lemmings)
+```ini
+# Lemmings.uae
+kickstart=auto
+floppy0=/roms/amiga/Lemmings_1.adf
+floppy1=/roms/amiga/Lemmings_2.adf
+nr_floppies=2
+boot1=floppy
+```
+
+Example 3-disk setup (Desert Strike)
+```ini
+# DesertStrike.uae
+kickstart=auto
+floppy0=/roms/amiga/Desert_Strike_Disk1.adf
+floppy1=/roms/amiga/Desert_Strike_Disk2.adf
+floppy2=/roms/amiga/Desert_Strike_Disk3.adf
+nr_floppies=3
+boot1=floppy
+```
+
+Copy the .uae file into your /roms/amiga/ folder.  
+If .uae files are visible in your game list, you can launch them directly from the Amiga menu; otherwise, load them through RetroArch → Load Content.
+
+💡 Tip:  
+While this works fine, floppy loading is slow and can affect gameplay experience.
+For smoother performance and faster load times, consider using WHDLoad (.LHA) versions instead — see the next section for that guide.
+
+### Amiga multi-disk games (LHA method)
 You can download multidisk games here: https://www.whdownload.com/  
 Keep them in their .LHA files and copy them to `/roms/amiga` folder.
