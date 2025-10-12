@@ -109,3 +109,7 @@ boot1=floppy
 ```
 
 You can place .mod files in /roms/amiga/modules/ and load them inside ProTracker from the Disk Options → MODS: path.
+
+### Amiga multidisk games
+You can download multidisk games here: https://www.whdownload.com/  
+Keep them in their .LHA files.
