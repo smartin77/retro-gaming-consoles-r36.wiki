@@ -35,7 +35,8 @@ You can have wifi connection when you use supported WIFI USB dongle. I ame using
 In "Options" menu in console UI you have "WIFI" section. In this section you can connect to any of wifi networks available.
 First you have to "Connect to new WIFI connection", where you can connect yo wifi network you want. Of course you also need to put password to this network.  
 After successful connection you have your network info in "Current Network Info" within network manager.  
-For succesful remote connection you need to enable "Enable Remote Services" in main "Options". You will have connection "Address" in "Network Info".  
+For succesful remote connection you need to enable "Enable Remote Services" in main "Options". You will have connection "Address" in "Network Info".
+
 For example:
 ```
 ssh ark@192.168.0.104
