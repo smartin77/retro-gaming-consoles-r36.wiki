@@ -69,6 +69,13 @@ Find following section:
 </system>
 ```
 
+Edit the <extension> line and add .uae like so:
+```
+<extension>.uae .adf .adz .dms .ipf .zip .7z</extension>
+```
+You can use command "sudo vi es_systems.cfg" for file edit.  
+Now you can see also files with .uae extension. By default you can see no extension in listing just filename.
+
 
 ### Amiga ProTracker 2.3f
 Download Amiga ProTracker 2.3f: https://github.com/8bitbubsy/pt23f
