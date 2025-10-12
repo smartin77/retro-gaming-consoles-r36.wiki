@@ -30,7 +30,7 @@ Libreto Retroarch ZX Spectrum guide: https://docs.libretro.com/library/fuse/
 
 Libreto Retroarch Amiga guide: https://docs.libretro.com/library/puae/
 
-### SSH connection in to console
+### SSH connection into console
 You can have wifi connection when you use supported WIFI USB dongle. I ame using MSI one.
 In "Options" menu in console UI you have "WIFI" section. In this section you can connect to any of wifi networks available.
 First you have to "Connect to new WIFI connection", where you can connect yo wifi network you want. Of course you also need to put password to this network.  
