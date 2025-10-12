@@ -52,14 +52,19 @@ _**Use caution** — installing large packages can quickly fill your root partit
 
 ## Amiga emulation
 
-### Enabling UAE settings
-Amiga emulator engine supports .UAE configuration files which are widely used by the Amiga emulators.  
-You can copy your .uae files to /roms/amiga/ folder, but by default you can see them. You can use them via "Load Content" in RetroArch menu (SELECT+X while app running or from RetroArch main menu).  
-If you want to display files with .uae extension, you need to modify RetroArch configuration file.  
-To do that you have to ssh into console and modify "/etc/emulationstation/es_systems.cfg" file.  
-Files are displayed normally in alfabetical order, so when you have for example application.adf and application.uae, you can load the second one, to use UAE settings.
+### Enabling UAE Configuration Support
+The Amiga emulator engine (PUAE) supports .uae configuration files used by desktop Amiga emulators.
+You can copy .uae files into the /roms/amiga/ folder.
 
-Find following section:
+By default, only .adf and a few other extensions are visible.
+To show .uae files directly in the game list, you need to modify the EmulationStation system configuration file.
+
+SSH into your console and edit:
+```bash
+sudo vi /etc/emulationstation/es_systems.cfg
+```
+
+Locate the Amiga section:
 ```xml title="es_systems.cfg"
 <system>
     <name>amiga</name>
@@ -74,14 +79,16 @@ Edit the <extension> line and add .uae like so:
 ```
 <extension>.uae .adf .adz .dms .ipf .zip .7z</extension>
 ```
-You can use command "sudo vi es_systems.cfg" for file edit.  
-Now you can see also files with .uae extension. By default you can see no extension in listing just filename.
+Save and restart EmulationStation (or reboot the console).
+
+Now .uae files will appear in the Amiga list.  
+By default, file extensions are hidden — if both game.adf and game.uae exist, both will display under the same name.
 
 
 ### Amiga ProTracker 2.3f
-Download Amiga ProTracker 2.3f: https://github.com/8bitbubsy/pt23f
+Download from: https://github.com/8bitbubsy/pt23f
 
-#### Amiga ProTracker UAE configuration file
+#### ProTracker .uae Configuration Example
 ```ini title="Pt23f.uae"
 # Pt23f.uae
 
@@ -91,11 +98,14 @@ kickstart=auto
 # Boot ProTracker floppy
 floppy0=/roms/amiga/Pt23f.adf
 
-# Mount a writable hard drive for your MODs
-# modules have to be copied in /roms/amiga/modules/ folder
+# Mount writable drives
+# /roms/amiga/ → Work:
+# /roms/amiga/modules/ → Mods:
 filesystem2=rw,DH0:Work:/roms/amiga/,0
 filesystem2=rw,DH1:Mods:/roms/amiga/modules/,0
 
 # Prevent auto-boot from HDDs
 boot1=floppy
 ```
+
+You can place .mod files in /roms/amiga/modules/ and load them inside ProTracker from the Disk Options → MODS: path.
