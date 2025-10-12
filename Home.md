@@ -21,8 +21,6 @@ Since I own an R36H and have gone through the process of updating, configuring, 
 - 🧩 [ZX Spectrum SoundTracker 1.1 on R36H (YouTube)](https://www.youtube.com/watch?v=729jATLRYW4)  
 - 🎶 [Amiga ProTracker 2.3f on R36H (YouTube)](https://www.youtube.com/watch?v=Z08yWQFMKy4)
 
----
-
 ## SSH Connection to the Console
 
 Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. I’m using an MSI-branded one.  
