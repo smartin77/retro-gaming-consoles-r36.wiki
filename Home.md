@@ -112,4 +112,4 @@ You can place .mod files in /roms/amiga/modules/ and load them inside ProTracker
 
 ### Amiga multidisk games
 You can download multidisk games here: https://www.whdownload.com/  
-Keep them in their .LHA files.
+Keep them in their .LHA files and copy them to `/roms/amiga` folder.
