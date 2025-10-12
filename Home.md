@@ -139,8 +139,8 @@ Copy the .uae file into your /roms/amiga/ folder.
 If .uae files are visible in your game list, you can launch them directly from the Amiga menu; otherwise, load them through RetroArch → Load Content.
 
 💡 Tip:  
-While this works fine, floppy loading is slow and can affect gameplay experience.
-For smoother performance and faster load times, consider using WHDLoad (.LHA) versions instead — see the next section for that guide.
+_While this works fine, floppy loading is slow and can affect gameplay experience._
+_For smoother performance and faster load times, consider using WHDLoad (.LHA) versions instead — see the next section for that guide._
 
 ### Amiga multi-disk games (LHA method)
 You can download multidisk games here: https://www.whdownload.com/  
