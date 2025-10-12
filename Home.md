@@ -146,3 +146,22 @@ _For smoother performance and faster load times, consider using WHDLoad (.LHA) v
 ### Amiga multi-disk games (LHA method)
 You can download multidisk games here: https://www.whdownload.com/  
 Keep them in their .LHA files and copy them to `/roms/amiga` folder.
+
+## PC emulation (DOS engine)
+You can copy your MS-DOS games or applications into the /roms/dos/ folder.  
+Each program should have its own subfolder containing all required files — this keeps paths clean and prevents conflicts.
+
+### FastTracker
+[FastTracker II](https://www.vgmpf.com/Wiki/index.php/Fasttracker_II) is a classic DOS-based music tracker.  
+You can run it under the built-in DOS engine (DOSBox core).  
+I tested version 2.09, which works well for smaller modules, but playback with more than 8 channels may cause audio lag or granular artifacts due to CPU emulation limits.
+
+If that happens, you can improve performance by:
+
+Setting CPU Core to dynamic
+
+Setting CPU Cycles to max (or around 30000–40000)
+
+Increasing the Audio Buffer Size to 4096
+
+These can be adjusted from the RetroArch Quick Menu → Options, or through a custom .conf file for DOSBox.
