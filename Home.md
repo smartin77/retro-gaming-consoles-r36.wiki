@@ -20,6 +20,7 @@ Since I own an R36H and have gone through the process of updating, configuring, 
 - 💿 [Libretro Amiga (PUAE) Docs](https://docs.libretro.com/library/puae/)  
 - 🧩 [ZX Spectrum SoundTracker 1.1 on R36H (YouTube)](https://www.youtube.com/watch?v=729jATLRYW4)  
 - 🎶 [Amiga ProTracker 2.3f on R36H (YouTube)](https://www.youtube.com/watch?v=Z08yWQFMKy4)
+- ⚙️ [PC FastTracker 2.09 on R36H (YouTube)](https://www.youtube.com/watch?v=ERfKWmY35WA)
 
 ## SSH Connection to the Console
 
