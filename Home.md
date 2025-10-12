@@ -21,7 +21,7 @@ Since I own an R36H and have gone through the process of updating, configuring, 
 
 ## SSH Connection to the Console
 
-Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. I’m using an MSI-branded one.  
+Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. I’m using my very old MSI US300EX Lite.
 
 In the **Options** menu of the console UI, open the **Wi-Fi** section.  
 1. Choose **Connect to New Wi-Fi Network** and enter your network password.  
