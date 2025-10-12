@@ -17,10 +17,10 @@ Since I own an R36H and have gone through the process of updating, configuring, 
 - 🎵 [Dirtywave M8 Headless Tracker Project](https://github.com/Dirtywave/M8Firmware)  
 - 💻 [Libretro RetroArch Docs](https://docs.libretro.com/)  
 - 🕹️ [Libretro ZX Spectrum (Fuse) Docs](https://docs.libretro.com/library/fuse/)  
-- 💿 [Libretro Amiga (PUAE) Docs](https://docs.libretro.com/library/puae/)  
+- ⚙️ [Libretro Amiga (PUAE) Docs](https://docs.libretro.com/library/puae/)  
 - 🧩 [ZX Spectrum SoundTracker 1.1 on R36H (YouTube)](https://www.youtube.com/watch?v=729jATLRYW4)  
 - 🎶 [Amiga ProTracker 2.3f on R36H (YouTube)](https://www.youtube.com/watch?v=Z08yWQFMKy4)
-- ⚙️ [PC FastTracker 2.09 on R36H (YouTube)](https://www.youtube.com/watch?v=ERfKWmY35WA)
+- 💿 [PC FastTracker 2.09 on R36H (YouTube)](https://www.youtube.com/watch?v=ERfKWmY35WA)
 
 ## SSH Connection to the Console
 
