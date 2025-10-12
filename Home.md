@@ -30,6 +30,9 @@ Libreto Retroarch ZX Spectrum guide: https://docs.libretro.com/library/fuse/
 
 Libreto Retroarch Amiga guide: https://docs.libretro.com/library/puae/
 
+### SSH connection in to console
+You can have wifi connection when you use supported WIFI USB dongle.
+
 ### Amiga ProTracker 2.3f
 Download Amiga ProTracker 2.3f: https://github.com/8bitbubsy/pt23f
 
