@@ -3,10 +3,7 @@
 This project is a guide for the Boyhom R36H and R36S handheld retro consoles.  
 Since I own an R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and knowledge gathered along the way.
 
-## (DRAFT...)
-
-### Useful Links
-
+## Useful Links
 - 📺 [Install ArkOS YouTube Guide](https://www.youtube.com/watch?v=5y-zTkEGJkI)  
 - 📘 [Written ArkOS Install/Update Guide](https://www.teamxnl.com/installing-or-updating-arkos-r36s-r36h/)  
 - 🎮 [How to Add Amiga Games (YouTube)](https://www.youtube.com/watch?v=t5Nd4uEVsHY)  
