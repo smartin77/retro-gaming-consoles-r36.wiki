@@ -41,6 +41,12 @@ For example:
 ```
 ssh ark@192.168.0.104
 ```
+When you succesfully connect console to the internet also system time of console will be updates according to selected Time Zone (START button  > Advanced Settings > Time Zone)
+
+### ArkOS OTA update
+Because updates of the original ArcOS aren't that frequent, you can use OTA (over-the-air) update.  
+You need stable wifi connection. Then you can use "UPDATE" section in main "OPTIONS".
+
 ## Amiga emulation
 
 ### Amiga ProTracker 2.3f
