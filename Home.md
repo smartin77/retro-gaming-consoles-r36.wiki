@@ -56,7 +56,8 @@ ArkOS is based on Ubuntu 19.10, so you can use normal shell commands and also `a
 Amiga emulator engine supports .UAE configuration files which are widely used by the Amiga emulators.  
 You can copy your .uae files to /roms/amiga/ folder, but by default you can see them. You can use them via "Load Content" in RetroArch menu (SELECT+X while app running or from RetroArch main menu).  
 If you want to display files with .uae extension, you need to modify RetroArch configuration file.  
-To do that you have to ssh into console and modify "/etc/emulationstation/es_systems.cfg" file.
+To do that you have to ssh into console and modify "/etc/emulationstation/es_systems.cfg" file.  
+Files are displayed normally in alfabetical order, so when you have for example application.adf and application.uae, you can load the second one, to use UAE settings.
 
 Find following section:
 ```xml title="es_systems.cfg"
