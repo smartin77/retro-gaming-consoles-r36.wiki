@@ -1,7 +1,7 @@
 # R36H / R36S Handheld Retro Console Guide
 
-This project is a guide for the Boyhom R36H and R36S handheld retro consoles.  
-Since I own an R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and knowledge gathered along the way.
+This project is a guide for the R36H and R36S handheld retro consoles.  
+Since I own an Boyhom R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and knowledge gathered along the way.
 
 ## Useful Links
 - 📺 [Install ArkOS YouTube Guide](https://www.youtube.com/watch?v=5y-zTkEGJkI)  
