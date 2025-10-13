@@ -88,46 +88,52 @@ Update script with following:
 ```bash title="USB Drive Mount.sh"
 #!/bin/bash
 # Enhanced ArkOS mount script — supports USB (/dev/sd*) and SD slot (/dev/mmcblk*)
+# Updated to properly handle FAT/VFAT/NTFS filesystems
 
-if [ ! -d "/mnt/usbdrive/" ]; then
-    sudo mkdir /mnt/usbdrive
+MOUNTPOINT="/mnt/usbdrive"
+
+# Ensure mount point exists
+if [ ! -d "$MOUNTPOINT" ]; then
+    sudo mkdir -p "$MOUNTPOINT"
 fi
 
-# Try to auto-detect any available device (partitioned or not)
+# Auto-detect first available storage device (partitioned or not)
 DEVICE=$(ls /dev/sda1 /dev/sda /dev/mmcblk1p1 /dev/mmcblk1 2>/dev/null | head -n1)
 
 if [ -z "$DEVICE" ]; then
-    printf "\n\n\e[91mNo supported device found (USB or SD)...\n"
-    printf "\033[0m"
+    printf "\n\n\e[91mNo supported device found (USB or SD)...\n\033[0m\n"
     sleep 3
     exit 1
 fi
 
-filesystem=$(lsblk -no FSTYPE "$DEVICE")
+# Detect filesystem type (case-insensitive)
+filesystem=$(lsblk -no FSTYPE "$DEVICE" | tr '[:upper:]' '[:lower:]')
+
+# Map ntfs to ntfs-3g for proper mounting
 if [ "$filesystem" = "ntfs" ]; then
     filesystem="ntfs-3g"
 fi
 
+# Charset and permissions options for FAT/NTFS-like filesystems
 altCharSet=""
-if [[ "$filesystem" =~ ^(vfat|fat16|fat32|ntfs|ntfs-3g)$ ]]; then
+if [[ "$filesystem" =~ ^(vfat|fat|fat16|fat32|ntfs|ntfs-3g)$ ]]; then
     altCharSet=",iocharset=iso8859-1"
 fi
 
-# Use auto if filesystem unknown
+# If filesystem is unknown, let mount auto-detect
 if [ -z "$filesystem" ]; then
     filesystem="auto"
 fi
 
-sudo mount -t "$filesystem" "$DEVICE" /mnt/usbdrive -o uid=1002,gid=1002$altCharSet
+# Attempt to mount
+sudo mount -t "$filesystem" "$DEVICE" "$MOUNTPOINT" -o uid=1002,gid=1002$altCharSet
 status=$?
 
-if test $status -eq 0; then
-    printf "\n\n\e[32m$filesystem device ($DEVICE) mounted to /mnt/usbdrive...\n"
-    printf "\033[0m"
+if [ $status -eq 0 ]; then
+    printf "\n\n\e[32m$filesystem device ($DEVICE) mounted to $MOUNTPOINT...\n\033[0m\n"
     sleep 3
 else
-    printf "\n\n\e[91mCould not mount device ($DEVICE) — not a supported filesystem (Fat, ExFAT, NTFS)...\n"
-    printf "\033[0m"
+    printf "\n\n\e[91mCould not mount device ($DEVICE) — not a supported filesystem (FAT, ExFAT, NTFS)...\n\033[0m\n"
     sleep 3
 fi
 ```
