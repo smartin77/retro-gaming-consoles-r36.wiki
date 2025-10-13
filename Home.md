@@ -73,7 +73,7 @@ Official ArkOS releases are not frequent, but you can use OTA (over-the-air) upd
 You’ll need a stable Wi-Fi connection, then ese the UPDATE section in the main OPTIONS menu
 
 ## Managing my roms via a web browser
-Ensure you've configured your wifi connection to console [here](https://github.com/smartin77/retro-gaming-consoles-r36/wiki#ssh-connection-to-the-console)
+Ensure you've configured your wifi connection to console [here](#ssh-connection-to-the-console)
 
 ## ArkOS is Ubuntu
 ArkOS is based on Ubuntu 19.10, so you can use standard shell commands, including: `apt install`.
