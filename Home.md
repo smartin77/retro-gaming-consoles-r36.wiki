@@ -19,6 +19,13 @@ Since I own an Boyhom R36H and have gone through the process of updating, config
 - 🎶 [Amiga ProTracker 2.3f on R36H (YouTube)](https://www.youtube.com/watch?v=Z08yWQFMKy4)
 - 💿 [PC FastTracker 2.09 on R36H (YouTube)](https://www.youtube.com/watch?v=ERfKWmY35WA)
 
+## Hotkeys
+**Exit Game**
+SELECT buttom + START button (second press to confirm)
+
+**Pause Game**
+SELECT buttom + X button
+
 ## SSH Connection to the Console
 
 Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. I’m using my very old MSI US300EX Lite.
