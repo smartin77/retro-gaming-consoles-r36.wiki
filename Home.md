@@ -48,6 +48,59 @@ ArkOS is based on Ubuntu 19.10, so you can use standard shell commands, includin
 
 _**Use caution** — installing large packages can quickly fill your root partition._
 
+## USB Drive Mount functionality doesn't work
+Locate mount script "USB Drive Mount.sh" on path /opt/system.  
+Script using spaces in its name so use command: `vim "USB Drive Mount.sh"`
+
+Update script with following:
+```bash title="USB Drive Mount.sh"
+#!/bin/bash
+# Enhanced ArkOS mount script — supports USB (/dev/sd*) and SD slot (/dev/mmcblk*)
+
+if [ ! -d "/mnt/usbdrive/" ]; then
+    sudo mkdir /mnt/usbdrive
+fi
+
+# Try to auto-detect any available device (partitioned or not)
+DEVICE=$(ls /dev/sda1 /dev/sda /dev/mmcblk1p1 /dev/mmcblk1 2>/dev/null | head -n1)
+
+if [ -z "$DEVICE" ]; then
+    printf "\n\n\e[91mNo supported device found (USB or SD)...\n"
+    printf "\033[0m"
+    sleep 3
+    exit 1
+fi
+
+filesystem=$(lsblk -no FSTYPE "$DEVICE")
+if [ "$filesystem" = "ntfs" ]; then
+    filesystem="ntfs-3g"
+fi
+
+altCharSet=""
+if [[ "$filesystem" =~ ^(vfat|fat16|fat32|ntfs|ntfs-3g)$ ]]; then
+    altCharSet=",iocharset=iso8859-1"
+fi
+
+# Use auto if filesystem unknown
+if [ -z "$filesystem" ]; then
+    filesystem="auto"
+fi
+
+sudo mount -t "$filesystem" "$DEVICE" /mnt/usbdrive -o uid=1002,gid=1002$altCharSet
+status=$?
+
+if test $status -eq 0; then
+    printf "\n\n\e[32m$filesystem device ($DEVICE) mounted to /mnt/usbdrive...\n"
+    printf "\033[0m"
+    sleep 3
+else
+    printf "\n\n\e[91mCould not mount device ($DEVICE) — not a supported filesystem (Fat, ExFAT, NTFS)...\n"
+    printf "\033[0m"
+    sleep 3
+fi
+
+```
+
 ## Amiga emulation
 
 ### Enabling UAE Configuration Support
