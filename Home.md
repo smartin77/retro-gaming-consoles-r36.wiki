@@ -32,6 +32,15 @@ SELECT buttom + B button
 **Access RetroArch Menu** (_just from game or running app, not from menu or submenus_)  
 SELECT buttom + X button
 
+**Adjust brightness**  
+push Righ jostick (R3) + Up/Down on the D-pad
+
+**Save / Load Game**  
+SELECT button + L1/R1
+
+**Save Position**  
+SELECT button + Up/Down on the D-pad
+
 ## SSH Connection to the Console
 
 Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. I’m using my very old MSI US300EX Lite.
