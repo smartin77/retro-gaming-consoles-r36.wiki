@@ -89,6 +89,7 @@ Update script with following:
 #!/bin/bash
 # Enhanced ArkOS mount script — supports USB (/dev/sd*) and SD slot (/dev/mmcblk*)
 # Handles FAT, VFAT, ExFAT, NTFS and both partitioned/unpartitioned cards
+# Prefer first partition (p1) if multiple exist — ignore others like p2 (Windows system partition)
 
 MOUNTPOINT="/mnt/usbdrive"
 
