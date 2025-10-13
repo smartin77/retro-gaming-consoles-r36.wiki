@@ -29,7 +29,7 @@ SELECT buttom + A button
 **Restart Game**  
 SELECT buttom + B button
 
-**Access RetroArch Menu** (just from amme or running app, not from menu or submenus)  
+**Access RetroArch Menu** (_just from game or running app, not from menu or submenus_)  
 SELECT buttom + X button
 
 ## SSH Connection to the Console
