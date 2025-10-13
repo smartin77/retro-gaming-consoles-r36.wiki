@@ -50,12 +50,12 @@ SELECT button + Up/Down on the D-pad
 
 ## SSH Connection to the Console
 
-Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. I’m using my very old MSI US300EX Lite.
+Wi-Fi connectivity works if you use a supported USB Wi-Fi dongle. _I’m using my very old MSI US300EX Lite._
 
 In the **Options** menu of the console UI, open the **Wi-Fi** section.  
-1. Choose **Connect to New Wi-Fi Network** and enter your network password
-1. To enable remote access (SSH/SFTP/SMB), go to the main **Options** menu and select **Enable Network Services**
-1. Once connected, your network details will appear under **Current Network Info**
+1. Choose **Connect to New Wi-Fi Network** and enter your network password  
+2. To enable remote access (SSH/SFTP/SMB), go to the main **Options** menu and select **Enable Network Services**  
+3. Once connected, your network details will appear under **Current Network Info**  
 
 You’ll see your console’s IP address there, e.g.:
 
