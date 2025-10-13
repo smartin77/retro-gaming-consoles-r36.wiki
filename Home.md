@@ -20,10 +20,10 @@ Since I own an Boyhom R36H and have gone through the process of updating, config
 - 💿 [PC FastTracker 2.09 on R36H (YouTube)](https://www.youtube.com/watch?v=ERfKWmY35WA)
 
 ## Hotkeys
-**Exit Game**
+**Exit Game**  
 SELECT buttom + START button (second press to confirm)
 
-**Pause Game**
+**Pause Game**  
 SELECT buttom + X button
 
 ## SSH Connection to the Console
