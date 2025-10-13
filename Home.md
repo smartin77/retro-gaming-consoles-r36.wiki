@@ -72,6 +72,9 @@ When connected to the Internet, the system clock will automatically sync to your
 Official ArkOS releases are not frequent, but you can use OTA (over-the-air) updates directly.  
 You’ll need a stable Wi-Fi connection, then ese the UPDATE section in the main OPTIONS menu
 
+## Managing my roms via a web browser
+Ensure you've configured your wifi connection to console [here](SSH Connection to the Console)
+
 ## ArkOS is Ubuntu
 ArkOS is based on Ubuntu 19.10, so you can use standard shell commands, including: `apt install`.
 
