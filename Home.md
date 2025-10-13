@@ -98,7 +98,27 @@ else
     printf "\033[0m"
     sleep 3
 fi
+```
+Unmount script mostly works fine, but you can also improve it. Locate script "USB Drive Unmount.sh" and update it:
+```bash title="USB Drive Unmount.sh"
+#!/bin/bash
 
+MOUNTPOINT="/mnt/usbdrive"
+
+if mountpoint -q "$MOUNTPOINT"; then
+    sudo umount "$MOUNTPOINT"
+    status=$?
+    if [ $status -eq 0 ]; then
+        printf "\n\n\e[32mDrive has been safely unmounted from %s...\n" "$MOUNTPOINT"
+    else
+        printf "\n\n\e[91mFailed to unmount %s (device busy?)\n" "$MOUNTPOINT"
+    fi
+else
+    printf "\n\n\e[93mNo device currently mounted at %s\n" "$MOUNTPOINT"
+fi
+
+printf "\033[0m"
+sleep 3
 ```
 
 ## Amiga emulation
