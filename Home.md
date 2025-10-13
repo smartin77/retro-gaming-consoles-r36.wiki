@@ -24,6 +24,12 @@ Since I own an Boyhom R36H and have gone through the process of updating, config
 SELECT buttom + START button (second press to confirm)
 
 **Pause Game**  
+SELECT buttom + A button
+
+**Restart Game**  
+SELECT buttom + B button
+
+**Access RetroArch Menu** (just from amme or running app, not from menu or submenus)  
 SELECT buttom + X button
 
 ## SSH Connection to the Console
