@@ -88,7 +88,7 @@ Update script with following:
 ```bash title="USB Drive Mount.sh"
 #!/bin/bash
 # Enhanced ArkOS mount script — supports USB (/dev/sd*) and SD slot (/dev/mmcblk*)
-# Updated to properly handle FAT/VFAT/NTFS filesystems
+# Handles FAT, VFAT, ExFAT, NTFS and both partitioned/unpartitioned cards
 
 MOUNTPOINT="/mnt/usbdrive"
 
@@ -97,8 +97,14 @@ if [ ! -d "$MOUNTPOINT" ]; then
     sudo mkdir -p "$MOUNTPOINT"
 fi
 
-# Auto-detect first available storage device (partitioned or not)
-DEVICE=$(ls /dev/sda1 /dev/sda /dev/mmcblk1p1 /dev/mmcblk1 2>/dev/null | head -n1)
+# Auto-detect storage device: prefer partitioned (p1), else raw device
+DEVICE=""
+for dev in /dev/sda1 /dev/mmcblk1p1 /dev/sda /dev/mmcblk1; do
+    if [ -e "$dev" ]; then
+        DEVICE="$dev"
+        break
+    fi
+done
 
 if [ -z "$DEVICE" ]; then
     printf "\n\n\e[91mNo supported device found (USB or SD)...\n\033[0m\n"
@@ -107,20 +113,33 @@ if [ -z "$DEVICE" ]; then
 fi
 
 # Detect filesystem type (case-insensitive)
-filesystem=$(lsblk -no FSTYPE "$DEVICE" | tr '[:upper:]' '[:lower:]')
+filesystem=$(lsblk -no FSTYPE "$DEVICE" 2>/dev/null | tr '[:upper:]' '[:lower:]')
 
-# Map ntfs to ntfs-3g for proper mounting
-if [ "$filesystem" = "ntfs" ]; then
-    filesystem="ntfs-3g"
+# Some devices (esp. ExFAT raw) may not show FSTYPE, try blkid
+if [ -z "$filesystem" ]; then
+    filesystem=$(sudo blkid -o value -s TYPE "$DEVICE" 2>/dev/null | tr '[:upper:]' '[:lower:]')
 fi
 
-# Charset and permissions options for FAT/NTFS-like filesystems
+# Map NTFS → ntfs-3g, ExFAT → exfat (depending on system driver)
+case "$filesystem" in
+    ntfs)
+        filesystem="ntfs-3g"
+        ;;
+    exfat)
+        # newer systems may use 'exfat' or 'exfat-fuse' interchangeably
+        if ! grep -q exfat /proc/filesystems; then
+            filesystem="exfat-fuse"
+        fi
+        ;;
+esac
+
+# Charset options for FAT-like filesystems
 altCharSet=""
-if [[ "$filesystem" =~ ^(vfat|fat|fat16|fat32|ntfs|ntfs-3g)$ ]]; then
+if [[ "$filesystem" =~ ^(vfat|fat|fat16|fat32|ntfs|ntfs-3g|exfat|exfat-fuse)$ ]]; then
     altCharSet=",iocharset=iso8859-1"
 fi
 
-# If filesystem is unknown, let mount auto-detect
+# If still unknown, let mount auto-detect
 if [ -z "$filesystem" ]; then
     filesystem="auto"
 fi
@@ -130,7 +149,7 @@ sudo mount -t "$filesystem" "$DEVICE" "$MOUNTPOINT" -o uid=1002,gid=1002$altChar
 status=$?
 
 if [ $status -eq 0 ]; then
-    printf "\n\n\e[32m$filesystem device ($DEVICE) mounted to $MOUNTPOINT...\n\033[0m\n"
+    printf "\n\n\e[32m$filesystem device ($DEVICE) mounted successfully to $MOUNTPOINT\n\033[0m\n"
     sleep 3
 else
     printf "\n\n\e[91mCould not mount device ($DEVICE) — not a supported filesystem (FAT, ExFAT, NTFS)...\n\033[0m\n"
