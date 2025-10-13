@@ -45,7 +45,7 @@ SELECT button + Up/Down on the D-pad
 ## Accessing ArkOS terminal physically
 * Plug in your usb keyboard
 * Exit EmulationStation by hitting ALT+F4 on your connected USB keyboard
-* You should now have a terminal login screen appear on the screen. User: `ark` Password: `ark`
+* You should now have a terminal login screen appear on the screen. Login: `ark` Password: `ark`
 * If you'd like to go back to EmulationStation without restarting, do the following: `sudo systemctl restart emulationstation`
 
 ## SSH Connection to the Console
