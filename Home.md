@@ -182,7 +182,7 @@ sleep 3
 ```
 
 ## Amiga emulation
-**Note:** _That official ArkOS upto version 03292025 uses as default core Amiberry. Version 07312025 use UAE4ARM core._
+**Note:** _The official ArkOS, up to version 03292025, uses Amiberry as the default core. Version 07312025 and later use the UAE4ARM core._
 
 ### Enabling UAE Configuration Support
 The Amiga emulator engine (PUAE) supports .uae configuration files used by desktop Amiga emulators.
