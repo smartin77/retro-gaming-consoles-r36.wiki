@@ -70,7 +70,9 @@ When connected to the Internet, the system clock will automatically sync to your
 
 ### ArkOS OTA update
 Official ArkOS releases are not frequent, but you can use OTA (over-the-air) updates directly.  
-You’ll need a stable Wi-Fi connection, then ese the UPDATE section in the main OPTIONS menu
+You’ll need a stable Wi-Fi connection, then ese the UPDATE section in the main OPTIONS menu.
+
+**Note:** _When you updating ArkOS from official image 12242024, first automatic will be to version and next update will be to higher or current version._
 
 ## Managing roms via web browser
 Ensure you've configured your wifi connection to console [here](#ssh-connection-to-the-console). Then use ADDRESS from **Current Network Info** in your desktop or mobile browser along with http protocol, e.g.: `http://192.168.0.104`
