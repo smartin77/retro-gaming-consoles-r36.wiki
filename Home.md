@@ -11,7 +11,6 @@ Since I own an Boyhom R36H and have gone through the process of updating, config
 - 📖 [RG351MP FAQ (applies to ArkOS in general)](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG351MP)  
 - ✅ [ArkOS Emulators and Ports information](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information)
 - 🌱 [Community-maintained ArkOS (AeolusUX)](https://github.com/AeolusUX/ArkOS-R3XS)  
-- 🎵 [Dirtywave M8 Headless Tracker Project](https://github.com/Dirtywave/M8HeadlessFirmware)  
 - 💻 [Libretro RetroArch Docs](https://docs.libretro.com/)  
 - 🕹️ [Libretro ZX Spectrum (Fuse) Docs](https://docs.libretro.com/library/fuse/)  
 - ⚙️ [Libretro Amiga (PUAE) Docs](https://docs.libretro.com/library/puae/)  
