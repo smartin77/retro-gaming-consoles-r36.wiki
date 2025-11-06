@@ -294,3 +294,36 @@ Setting CPU Cycles to max (or around 30000–40000)
 Increasing the Audio Buffer Size to 4096
 
 These can be adjusted from the RetroArch Quick Menu → Options, or through a custom .conf file for DOSBox.
+
+## Portmaster
+### Overview
+PortMaster allows installing and managing standalone ports (games/apps) on ArkOS, including titles like Quake II. Some ArkOS builds already include PortMaster files but do not show it in the user interface by default. This section explains how to enable and update PortMaster directly from your console.
+
+### Prerequisites
+* ArkOS installed and updated
+* Wi-Fi connection configured on the console
+* SSH access optional but useful (username: ark)
+* SD card with /roms/ports/ directory
+
+### Enabling PortMaster in the Ports Menu
+Even if PortMaster files are present in /roms/ports/PortMaster/, it will not show in the console UI unless a launcher script exists in /roms/ports/.
+
+1. Check if PortMaster files exist in "/roms/ports/PortMaster/"
+
+2. Create the launcher script: Using SSH or console terminal:
+
+```cmd
+cd /roms/ports
+
+
+cat << 'EOF' > portmaster.sh
+#!/bin/sh
+cd /roms/ports/PortMaster
+./PortMaster.sh
+EOF
+
+chmod +x portmaster.sh
+```
+
+3. Restart EmulationStation or reboot the console: `sudo systemctl restart emulationstation`
+
