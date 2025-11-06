@@ -327,3 +327,11 @@ chmod +x portmaster.sh
 
 3. Restart EmulationStation or reboot the console: `sudo systemctl restart emulationstation`
 
+Now, PortMaster appears under the "PORTS" section in the ArkOS menu.
+
+### Updating PortMaster
+* Launch PortMaster from the Ports menu.
+* If prompted with “Update available”, select Yes.
+* Wait for the update to complete (requires stable Wi-Fi).
+* After updating, PortMaster restarts with the latest features and port list.
+
