@@ -293,6 +293,12 @@ Increasing the Audio Buffer Size to 4096
 
 These can be adjusted from the RetroArch Quick Menu → Options, or through a custom .conf file for DOSBox.
 
+## Useful commands
+### Take a screenshot
+```shell
+sudo ffmpeg -f kmsgrab -i - -frames:v 1 -vf "hwdownload,format=bgr0" screenshot.png
+```
+
 ## Portmaster
 ### Overview
 PortMaster allows installing and managing standalone ports (games/apps) on ArkOS, including titles like Quake II. Some ArkOS builds already include PortMaster files but do not show it in the user interface by default. This section explains how to enable and update PortMaster directly from your console.
