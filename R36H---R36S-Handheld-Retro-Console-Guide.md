@@ -298,6 +298,11 @@ These can be adjusted from the RetroArch Quick Menu → Options, or through a cu
 ```shell
 sudo ffmpeg -f kmsgrab -i - -frames:v 1 -vf "hwdownload,format=bgr0" screenshot.png
 ```
+### Copy file from handheld device
+For shell commans uder Windows use for example Git Bash console (MINGW64)
+```shell
+scp ark@<IP_ADDRESS>:/home/ark/screenshot.png ~/Desktop/
+```
 
 ## Portmaster
 ### Overview
